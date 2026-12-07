@@ -11,7 +11,7 @@ export async function globalSetup(): Promise<void> {
     }
 
     console.log("Starting MongoDB testcontainer...");
-    container = await new MongoDBContainer("mongo:7.0")
+    container = await new MongoDBContainer("mongo:9.0")
         .withExposedPorts({ container: 27017, host: 27018 })
         .start();
 
